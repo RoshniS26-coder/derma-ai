@@ -1,0 +1,23 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Patient data & local storage — NEVER commit
+backend/storage/
+
+# Python / backend
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+*.log
